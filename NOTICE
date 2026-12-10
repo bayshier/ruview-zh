@@ -1,0 +1,30 @@
+RuView 中文翻译版（ruview-zh）
+Copyright 2026 Easin
+
+原项目：ruvnet/RuView
+https://github.com/ruvnet/RuView
+Copyright (c) 2024 rUv · MIT License
+
+本仓库是上述项目 README 的中文翻译，不包含上游源码。
+MIT 许可允许翻译与再分发，译文同样以 MIT 提供。
+
+相对原文的变化：
+1. 全文翻译为简体中文。
+2. 所有相对路径（assets/、docs/、firmware/、v2/、plugins/、harness/ 等）
+   改写为指向上游仓库 main 分支的绝对地址。因此本仓库不含图片与源码，
+   图片经 raw.githubusercontent.com 加载；若上游调整目录结构，这些链接
+   需要随之更新。
+3. 删除原 README 末尾的「Creator Affiliate Program」（创作者返佣计划）
+   一节，以及其中唯一的推广链接。这与本仓库一贯不收录赞助与推广内容的
+   做法一致；其余正文（含 Beta 限制、模型成熟度等诚实性声明）完整保留，
+   未做任何弱化。
+4. 顶部新增翻译说明与视频演示章节。
+
+同步基线：见 README 顶部「同步基线」一行（上游 commit SHA）。
+翻译：Easin（@bayshier）。如有出入，以上游英文原文为准。
+5. assets/ruview-demo.mp4 与 assets/ruview-demo-poster.jpg 为第三方内容：
+   由 路飞（@0xluffy_eth）录制并发布在 X（原推文
+   https://x.com/0xluffy_eth/status/2130935572361605560 ），版权归原作者。
+   本仓库仅为演示用途收录，README 中已署名并链回原推文；如原作者要求，
+   会立即移除。该视频不属于 RuView 项目，也不在 MIT 许可覆盖范围内。
+   收录前已逐帧目检：画面仅含应用界面与项目 README，无 SSID、IP 或个人信息。
